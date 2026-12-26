@@ -1,0 +1,22 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Local portable runtime binaries (included in ZIP distribution, excluded from GitHub source)
+runtime/
+
+# Local SQLite database, WAL locks, automatic backups, and runtime logs
+data/*
+!data/.gitkeep
+
+# Build & OS artifacts
+build/
+dist/
+*.spec
+.DS_Store
+Thumbs.db
